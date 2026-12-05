@@ -3,8 +3,8 @@
   "status": "clear",
   "headline": "No verified disruptions. Proceed with optimistic caution.",
   "action": "Avoid demonstrations and follow police instructions. Check local transport notices before each major journey.",
-  "checked_at": "2026-12-04T19:04:47.088338+00:00",
-  "checked_at_local": "04 Dec 2026, 19:04 UTC",
+  "checked_at": "2026-12-05T01:48:45.768952+00:00",
+  "checked_at_local": "05 Dec 2026, 01:48 UTC",
   "sources_ok": 8,
   "sources_total": 14,
   "sources": [
@@ -13,7 +13,7 @@
       "url": "https://www.tmb.cat/en/barcelona-transport/service-notices",
       "ok": true,
       "hits": [],
-      "checked_at": "2026-12-04T19:04:47.941211+00:00"
+      "checked_at": "2026-12-05T01:48:46.856591+00:00"
     },
     {
       "name": "AMB mobility notices",
@@ -21,21 +21,21 @@
       "ok": false,
       "hits": [],
       "error": "HTTPError",
-      "checked_at": "2026-12-04T19:04:49.906748+00:00"
+      "checked_at": "2026-12-05T01:48:48.187342+00:00"
     },
     {
       "name": "AMB verified diversion: Diagonal / Travessera de les Corts, 28 Oct",
       "url": "https://www.ambmobilitat.cat/principales/Noticia.aspx?incidencia=28416",
       "ok": true,
       "hits": [],
-      "checked_at": "2026-12-04T19:04:50.876831+00:00"
+      "checked_at": "2026-12-05T01:48:49.827112+00:00"
     },
     {
       "name": "AMB verified diversion: Plaça Drassanes, 28 Oct",
       "url": "https://www.ambmobilitat.cat/Principales/Noticia.aspx?incidencia=28415",
       "ok": true,
       "hits": [],
-      "checked_at": "2026-12-04T19:04:51.827365+00:00"
+      "checked_at": "2026-12-05T01:48:51.440896+00:00"
     },
     {
       "name": "Generalitat verified train strike notice, 29 Oct",
@@ -43,14 +43,14 @@
       "ok": false,
       "hits": [],
       "error": "HTTPError",
-      "checked_at": "2026-12-04T19:04:52.206565+00:00"
+      "checked_at": "2026-12-05T01:48:52.132574+00:00"
     },
     {
       "name": "Rodalies de Catalunya",
       "url": "https://rodalies.gencat.cat/en/inici/index.html",
       "ok": true,
       "hits": [],
-      "checked_at": "2026-12-04T19:04:52.908829+00:00"
+      "checked_at": "2026-12-05T01:48:52.459047+00:00"
     },
     {
       "name": "Generalitat de Catalunya news",
@@ -58,14 +58,14 @@
       "ok": false,
       "hits": [],
       "error": "HTTPError",
-      "checked_at": "2026-12-04T19:04:53.149273+00:00"
+      "checked_at": "2026-12-05T01:48:53.341975+00:00"
     },
     {
       "name": "Barcelona city news",
       "url": "https://www.barcelona.cat/infobarcelona/en/",
       "ok": true,
       "hits": [],
-      "checked_at": "2026-12-04T19:04:53.649763+00:00"
+      "checked_at": "2026-12-05T01:48:53.892959+00:00"
     },
     {
       "name": "Mossos d'Esquadra press room",
@@ -73,28 +73,28 @@
       "ok": false,
       "hits": [],
       "error": "HTTPError",
-      "checked_at": "2026-12-04T19:04:54.066683+00:00"
+      "checked_at": "2026-12-05T01:48:54.272795+00:00"
     },
     {
       "name": "Catalan Civil Protection",
       "url": "https://interior.gencat.cat/ca/arees_dactuacio/proteccio_civil/",
       "ok": true,
       "hits": [],
-      "checked_at": "2026-12-04T19:04:55.444550+00:00"
+      "checked_at": "2026-12-05T01:48:54.788382+00:00"
     },
     {
       "name": "Barcelona tourism safety",
       "url": "https://www.barcelonaturisme.com/wv3/en/page/37/safety.html",
       "ok": true,
       "hits": [],
-      "checked_at": "2026-12-04T19:04:56.529647+00:00"
+      "checked_at": "2026-12-05T01:49:08.035394+00:00"
     },
     {
       "name": "UK FCDO Spain safety advice",
       "url": "https://www.gov.uk/foreign-travel-advice/spain/safety-and-security",
       "ok": true,
       "hits": [],
-      "checked_at": "2026-12-04T19:04:57.466165+00:00"
+      "checked_at": "2026-12-05T01:49:08.283386+00:00"
     },
     {
       "name": "Australia Smartraveller Spain",
@@ -102,7 +102,7 @@
       "ok": false,
       "hits": [],
       "error": "TimeoutError",
-      "checked_at": "2026-12-04T19:05:15.557308+00:00"
+      "checked_at": "2026-12-05T01:49:26.689611+00:00"
     },
     {
       "name": "US State Department Spain advisory",
@@ -110,7 +110,7 @@
       "ok": false,
       "hits": [],
       "error": "HTTPError",
-      "checked_at": "2026-12-04T19:05:15.674995+00:00"
+      "checked_at": "2026-12-05T01:49:26.814258+00:00"
     }
   ],
   "alerts": [],
